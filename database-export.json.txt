@@ -1,0 +1,8 @@
+[
+  { "name": "NVIDIA RTX 5090", "price": 1999, "description": "Next-gen flagship GPU with unparalleled performance.", "image": "/5090.jpg" },
+  { "name": "Mechanical Keyboard", "price": 129, "description": "Customizable RGB mechanical keys for gaming.", "image": "/keyboard.jpg" },
+  { "name": "Wireless Mouse", "price": 79, "description": "Ultra-fast response with ergonomic design.", "image": "/mouse.jpg" },
+  { "name": "Gaming Headset", "price": 149, "description": "Pro-level audio with noise-canceling mic.", "image": "/headset.jpg" },
+  { "name": "4K Gaming Monitor", "price": 499, "description": "27-inch 4K UHD display with 144Hz refresh rate.", "image": "/monitor.jpg" },
+  { "name": "Pro Game Controller", "price": 69, "description": "Ergonomic wireless gamepad with custom triggers.", "image": "/controller.jpg" }
+]
